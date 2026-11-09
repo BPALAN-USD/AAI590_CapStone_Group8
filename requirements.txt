@@ -1,0 +1,11 @@
+duckdb
+pandas
+numpy
+pyarrow
+requests
+holidays
+ipykernel
+scikit-learn
+xgboost
+torch
+matplotlib

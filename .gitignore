@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# Generated data: rebuild with 01_data_acquisition.ipynb
+dataset/*.duckdb
+dataset/*.duckdb.wal
+dataset/raw/
+
+# Secrets
+.env
+
+# Local scratch / generated outputs
+scratch_*.py
+models/
+results/
