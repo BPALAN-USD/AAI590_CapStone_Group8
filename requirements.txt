@@ -9,3 +9,5 @@ scikit-learn
 xgboost
 torch
 matplotlib
+streamlit
+ollama
