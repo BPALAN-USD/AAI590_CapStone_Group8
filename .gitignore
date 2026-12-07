@@ -11,7 +11,5 @@ dataset/raw/
 # Secrets
 .env
 
-# Local scratch / generated outputs
+# Local scratch
 scratch_*.py
-models/
-results/

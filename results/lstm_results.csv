@@ -1,0 +1,9 @@
+model,hourly_MAE,hourly_RMSE,hourly_R2,daily_MAE,daily_R2,n_site_days,vs. last week,split
+same_hour_yesterday,8.695,21.687,-0.06,103.924,0.217,408,-7.6%,recent
+same_hour_last_week,8.081,20.26,0.075,82.527,0.466,408,+0.0%,recent
+hour_of_week_mean,10.939,29.681,-0.986,111.445,0.241,408,-35.4%,recent
+lstm,6.543,17.714,0.293,92.252,0.586,408,+19.0%,recent
+same_hour_yesterday,12.272,39.299,0.346,185.892,0.286,273,-12.5%,precovid
+same_hour_last_week,10.908,34.334,0.501,132.921,0.569,273,+0.0%,precovid
+hour_of_week_mean,10.279,25.102,0.733,159.189,0.7,273,+5.8%,precovid
+lstm,9.505,36.014,0.451,117.769,0.616,273,+12.9%,precovid
